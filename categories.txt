@@ -1,0 +1,32 @@
+# Local service businesses that often skip websites and win on reputation.
+# One per line. Edit freely. Lines starting with # are ignored.
+landscaper
+lawn care service
+tree service
+pressure washing
+house cleaning service
+handyman
+painter
+roofer
+fence contractor
+concrete contractor
+flooring installer
+pool cleaning service
+junk removal
+mobile auto detailing
+auto repair shop
+tire shop
+barber shop
+hair salon
+nail salon
+dog groomer
+food truck
+bakery
+caterer
+tailor
+upholstery
+appliance repair
+locksmith
+moving company
+photographer
+personal trainer
